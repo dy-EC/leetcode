@@ -1,7 +1,6 @@
 //1170.
 #include <stdio.h>
 #include <stdlib.h>
-#include <string.h>
 
 static int f(char* a) {
     int min = 1000;
